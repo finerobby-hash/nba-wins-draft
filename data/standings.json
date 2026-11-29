@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:46:53Z",
+ "updated": "2026-11-29T09:48:28Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -19,13 +19,13 @@
   },
   {
    "abbr": "HOU",
-   "wins": 14,
+   "wins": 15,
    "losses": 5
   },
   {
    "abbr": "IND",
    "wins": 6,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "PHX",
@@ -60,7 +60,7 @@
   {
    "abbr": "OKC",
    "wins": 10,
-   "losses": 9
+   "losses": 10
   },
   {
    "abbr": "MIN",
@@ -94,12 +94,12 @@
   },
   {
    "abbr": "CHI",
-   "wins": 6,
+   "wins": 7,
    "losses": 12
   },
   {
    "abbr": "MIL",
-   "wins": 2,
+   "wins": 3,
    "losses": 18
   },
   {
@@ -110,7 +110,7 @@
   {
    "abbr": "PHI",
    "wins": 16,
-   "losses": 4
+   "losses": 5
   },
   {
    "abbr": "TOR",
@@ -119,7 +119,7 @@
   },
   {
    "abbr": "ORL",
-   "wins": 7,
+   "wins": 8,
    "losses": 10
   },
   {
@@ -130,12 +130,12 @@
   {
    "abbr": "CHA",
    "wins": 4,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "WAS",
    "wins": 7,
-   "losses": 12
+   "losses": 13
   },
   {
    "abbr": "SAC",
@@ -144,7 +144,7 @@
   },
   {
    "abbr": "BKN",
-   "wins": 4,
+   "wins": 5,
    "losses": 14
   },
   {
