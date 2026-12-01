@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:14:49Z",
+ "updated": "2026-12-01T11:15:06Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -9,17 +9,17 @@
   },
   {
    "abbr": "BOS",
-   "wins": 12,
+   "wins": 13,
    "losses": 8
   },
   {
    "abbr": "DEN",
    "wins": 11,
-   "losses": 7
+   "losses": 8
   },
   {
    "abbr": "HOU",
-   "wins": 15,
+   "wins": 16,
    "losses": 5
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "abbr": "NOP",
-   "wins": 6,
+   "wins": 7,
    "losses": 15
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "abbr": "OKC",
-   "wins": 10,
+   "wins": 11,
    "losses": 10
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "abbr": "DET",
-   "wins": 12,
+   "wins": 13,
    "losses": 7
   },
   {
@@ -85,7 +85,7 @@
   {
    "abbr": "DAL",
    "wins": 12,
-   "losses": 7
+   "losses": 8
   },
   {
    "abbr": "UTA",
@@ -99,13 +99,13 @@
   },
   {
    "abbr": "MIL",
-   "wins": 3,
+   "wins": 4,
    "losses": 18
   },
   {
    "abbr": "SAS",
    "wins": 17,
-   "losses": 4
+   "losses": 5
   },
   {
    "abbr": "PHI",
@@ -129,28 +129,28 @@
   },
   {
    "abbr": "CHA",
-   "wins": 4,
+   "wins": 5,
    "losses": 14
   },
   {
    "abbr": "WAS",
    "wins": 7,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "SAC",
    "wins": 2,
-   "losses": 17
+   "losses": 18
   },
   {
    "abbr": "BKN",
    "wins": 5,
-   "losses": 14
+   "losses": 15
   },
   {
    "abbr": "LAL",
    "wins": 16,
-   "losses": 4
+   "losses": 5
   }
  ]
 }
