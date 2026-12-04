@@ -481,5 +481,26 @@
 "wins": 113,
 "losses": 104,
 "proj": 419.9
+},
+{
+"date": "2026-12-04",
+"owner": "Cole",
+"wins": 109,
+"losses": 109,
+"proj": 414.5
+},
+{
+"date": "2026-12-04",
+"owner": "Joey",
+"wins": 102,
+"losses": 112,
+"proj": 396.1
+},
+{
+"date": "2026-12-04",
+"owner": "Robby",
+"wins": 114,
+"losses": 104,
+"proj": 420.3
 }
 ]

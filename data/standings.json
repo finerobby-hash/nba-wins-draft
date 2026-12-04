@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:17:12Z",
+ "updated": "2026-12-04T10:02:00Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -34,7 +34,7 @@
   },
   {
    "abbr": "POR",
-   "wins": 14,
+   "wins": 15,
    "losses": 7
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "abbr": "CLE",
-   "wins": 9,
+   "wins": 10,
    "losses": 12
   },
   {
@@ -74,7 +74,7 @@
   },
   {
    "abbr": "MIA",
-   "wins": 13,
+   "wins": 14,
    "losses": 7
   },
   {
@@ -90,12 +90,12 @@
   {
    "abbr": "UTA",
    "wins": 5,
-   "losses": 17
+   "losses": 18
   },
   {
    "abbr": "CHI",
    "wins": 8,
-   "losses": 12
+   "losses": 13
   },
   {
    "abbr": "MIL",
@@ -135,7 +135,7 @@
   {
    "abbr": "WAS",
    "wins": 7,
-   "losses": 14
+   "losses": 15
   },
   {
    "abbr": "SAC",
