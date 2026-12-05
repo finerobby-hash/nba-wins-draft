@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:02:00Z",
+ "updated": "2026-12-05T09:47:57Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -79,13 +79,13 @@
   },
   {
    "abbr": "ATL",
-   "wins": 13,
+   "wins": 14,
    "losses": 8
   },
   {
    "abbr": "DAL",
    "wins": 12,
-   "losses": 9
+   "losses": 10
   },
   {
    "abbr": "UTA",
@@ -104,13 +104,13 @@
   },
   {
    "abbr": "SAS",
-   "wins": 18,
+   "wins": 19,
    "losses": 5
   },
   {
    "abbr": "PHI",
    "wins": 18,
-   "losses": 5
+   "losses": 6
   },
   {
    "abbr": "TOR",
