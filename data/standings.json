@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:47:57Z",
+ "updated": "2026-12-06T09:48:05Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "abbr": "BOS",
-   "wins": 14,
+   "wins": 15,
    "losses": 8
   },
   {
@@ -35,7 +35,7 @@
   {
    "abbr": "POR",
    "wins": 15,
-   "losses": 7
+   "losses": 8
   },
   {
    "abbr": "LAC",
@@ -49,7 +49,7 @@
   },
   {
    "abbr": "MEM",
-   "wins": 15,
+   "wins": 16,
    "losses": 8
   },
   {
@@ -70,7 +70,7 @@
   {
    "abbr": "DET",
    "wins": 14,
-   "losses": 7
+   "losses": 8
   },
   {
    "abbr": "MIA",
