@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T09:48:05Z",
+ "updated": "2026-12-07T10:10:28Z",
  "source": "ESPN standings feed",
  "teams": [
   {
    "abbr": "NYK",
    "wins": 12,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "BOS",
@@ -14,12 +14,12 @@
   },
   {
    "abbr": "DEN",
-   "wins": 11,
+   "wins": 12,
    "losses": 9
   },
   {
    "abbr": "HOU",
-   "wins": 17,
+   "wins": 18,
    "losses": 5
   },
   {
@@ -30,7 +30,7 @@
   {
    "abbr": "PHX",
    "wins": 10,
-   "losses": 11
+   "losses": 12
   },
   {
    "abbr": "POR",
@@ -40,7 +40,7 @@
   {
    "abbr": "LAC",
    "wins": 5,
-   "losses": 16
+   "losses": 17
   },
   {
    "abbr": "NOP",
@@ -55,16 +55,16 @@
   {
    "abbr": "CLE",
    "wins": 10,
-   "losses": 12
+   "losses": 13
   },
   {
    "abbr": "OKC",
    "wins": 11,
-   "losses": 11
+   "losses": 12
   },
   {
    "abbr": "MIN",
-   "wins": 17,
+   "wins": 18,
    "losses": 6
   },
   {
@@ -89,7 +89,7 @@
   },
   {
    "abbr": "UTA",
-   "wins": 5,
+   "wins": 6,
    "losses": 18
   },
   {
@@ -100,7 +100,7 @@
   {
    "abbr": "MIL",
    "wins": 5,
-   "losses": 18
+   "losses": 19
   },
   {
    "abbr": "SAS",
@@ -119,7 +119,7 @@
   },
   {
    "abbr": "ORL",
-   "wins": 10,
+   "wins": 11,
    "losses": 10
   },
   {
@@ -134,13 +134,13 @@
   },
   {
    "abbr": "WAS",
-   "wins": 7,
+   "wins": 8,
    "losses": 15
   },
   {
    "abbr": "SAC",
    "wins": 2,
-   "losses": 19
+   "losses": 20
   },
   {
    "abbr": "BKN",
@@ -149,7 +149,7 @@
   },
   {
    "abbr": "LAL",
-   "wins": 17,
+   "wins": 18,
    "losses": 5
   }
  ]
