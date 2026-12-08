@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:10:28Z",
+ "updated": "2026-12-08T10:03:34Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "abbr": "IND",
-   "wins": 8,
+   "wins": 9,
    "losses": 14
   },
   {
@@ -45,7 +45,7 @@
   {
    "abbr": "NOP",
    "wins": 7,
-   "losses": 16
+   "losses": 17
   },
   {
    "abbr": "MEM",
@@ -75,7 +75,7 @@
   {
    "abbr": "MIA",
    "wins": 14,
-   "losses": 7
+   "losses": 8
   },
   {
    "abbr": "ATL",
@@ -95,7 +95,7 @@
   {
    "abbr": "CHI",
    "wins": 8,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "MIL",
@@ -114,7 +114,7 @@
   },
   {
    "abbr": "TOR",
-   "wins": 8,
+   "wins": 9,
    "losses": 13
   },
   {
@@ -124,13 +124,13 @@
   },
   {
    "abbr": "GSW",
-   "wins": 11,
+   "wins": 12,
    "losses": 10
   },
   {
    "abbr": "CHA",
    "wins": 5,
-   "losses": 15
+   "losses": 16
   },
   {
    "abbr": "WAS",
@@ -144,7 +144,7 @@
   },
   {
    "abbr": "BKN",
-   "wins": 6,
+   "wins": 7,
    "losses": 15
   },
   {
