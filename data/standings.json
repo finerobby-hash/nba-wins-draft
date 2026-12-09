@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:03:34Z",
+ "updated": "2026-12-09T10:40:35Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "abbr": "BOS",
-   "wins": 15,
+   "wins": 16,
    "losses": 8
   },
   {
@@ -50,7 +50,7 @@
   {
    "abbr": "MEM",
    "wins": 16,
-   "losses": 8
+   "losses": 9
   },
   {
    "abbr": "CLE",
@@ -80,7 +80,7 @@
   {
    "abbr": "ATL",
    "wins": 14,
-   "losses": 8
+   "losses": 9
   },
   {
    "abbr": "DAL",
@@ -104,7 +104,7 @@
   },
   {
    "abbr": "SAS",
-   "wins": 19,
+   "wins": 20,
    "losses": 5
   },
   {
