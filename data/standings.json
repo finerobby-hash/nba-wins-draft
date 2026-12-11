@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T10:41:46Z",
+ "updated": "2026-12-11T10:36:56Z",
  "source": "ESPN standings feed",
  "teams": [
   {
    "abbr": "NYK",
-   "wins": 12,
+   "wins": 13,
    "losses": 11
   },
   {
@@ -15,37 +15,37 @@
   {
    "abbr": "DEN",
    "wins": 12,
-   "losses": 9
+   "losses": 10
   },
   {
    "abbr": "HOU",
-   "wins": 18,
+   "wins": 19,
    "losses": 5
   },
   {
    "abbr": "IND",
    "wins": 9,
-   "losses": 14
+   "losses": 15
   },
   {
    "abbr": "PHX",
    "wins": 10,
-   "losses": 12
+   "losses": 13
   },
   {
    "abbr": "POR",
    "wins": 15,
-   "losses": 8
+   "losses": 9
   },
   {
    "abbr": "LAC",
    "wins": 5,
-   "losses": 17
+   "losses": 18
   },
   {
    "abbr": "NOP",
    "wins": 7,
-   "losses": 17
+   "losses": 18
   },
   {
    "abbr": "MEM",
@@ -55,26 +55,26 @@
   {
    "abbr": "CLE",
    "wins": 10,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "OKC",
-   "wins": 11,
+   "wins": 12,
    "losses": 12
   },
   {
    "abbr": "MIN",
    "wins": 18,
-   "losses": 6
+   "losses": 7
   },
   {
    "abbr": "DET",
-   "wins": 14,
+   "wins": 15,
    "losses": 8
   },
   {
    "abbr": "MIA",
-   "wins": 14,
+   "wins": 15,
    "losses": 8
   },
   {
@@ -84,23 +84,23 @@
   },
   {
    "abbr": "DAL",
-   "wins": 12,
+   "wins": 13,
    "losses": 10
   },
   {
    "abbr": "UTA",
-   "wins": 6,
+   "wins": 7,
    "losses": 18
   },
   {
    "abbr": "CHI",
-   "wins": 8,
+   "wins": 9,
    "losses": 14
   },
   {
    "abbr": "MIL",
    "wins": 5,
-   "losses": 19
+   "losses": 20
   },
   {
    "abbr": "SAS",
@@ -110,47 +110,47 @@
   {
    "abbr": "PHI",
    "wins": 18,
-   "losses": 6
+   "losses": 7
   },
   {
    "abbr": "TOR",
-   "wins": 9,
+   "wins": 10,
    "losses": 13
   },
   {
    "abbr": "ORL",
    "wins": 11,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "GSW",
-   "wins": 12,
+   "wins": 13,
    "losses": 10
   },
   {
    "abbr": "CHA",
    "wins": 5,
-   "losses": 16
+   "losses": 17
   },
   {
    "abbr": "WAS",
-   "wins": 8,
+   "wins": 9,
    "losses": 15
   },
   {
    "abbr": "SAC",
-   "wins": 2,
+   "wins": 3,
    "losses": 20
   },
   {
    "abbr": "BKN",
-   "wins": 7,
+   "wins": 8,
    "losses": 15
   },
   {
    "abbr": "LAL",
    "wins": 18,
-   "losses": 5
+   "losses": 6
   }
  ]
 }
