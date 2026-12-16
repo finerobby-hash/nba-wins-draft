@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:38:29Z",
+ "updated": "2026-12-16T09:45:19Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "abbr": "DEN",
-   "wins": 13,
+   "wins": 14,
    "losses": 10
   },
   {
@@ -35,7 +35,7 @@
   {
    "abbr": "POR",
    "wins": 15,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "LAC",
@@ -55,7 +55,7 @@
   {
    "abbr": "CLE",
    "wins": 10,
-   "losses": 15
+   "losses": 16
   },
   {
    "abbr": "OKC",
@@ -104,7 +104,7 @@
   },
   {
    "abbr": "SAS",
-   "wins": 21,
+   "wins": 22,
    "losses": 5
   },
   {
