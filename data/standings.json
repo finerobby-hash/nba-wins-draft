@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:40:46Z",
+ "updated": "2026-12-18T09:40:08Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -15,7 +15,7 @@
   {
    "abbr": "DEN",
    "wins": 14,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "HOU",
@@ -25,7 +25,7 @@
   {
    "abbr": "IND",
    "wins": 11,
-   "losses": 15
+   "losses": 16
   },
   {
    "abbr": "PHX",
@@ -34,7 +34,7 @@
   },
   {
    "abbr": "POR",
-   "wins": 15,
+   "wins": 16,
    "losses": 11
   },
   {
@@ -79,13 +79,13 @@
   },
   {
    "abbr": "ATL",
-   "wins": 15,
+   "wins": 16,
    "losses": 10
   },
   {
    "abbr": "DAL",
    "wins": 15,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "UTA",
@@ -109,7 +109,7 @@
   },
   {
    "abbr": "PHI",
-   "wins": 18,
+   "wins": 19,
    "losses": 9
   },
   {
