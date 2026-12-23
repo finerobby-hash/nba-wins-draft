@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:43:48Z",
+ "updated": "2026-12-23T09:44:11Z",
  "source": "ESPN standings feed",
  "teams": [
   {
@@ -60,7 +60,7 @@
   {
    "abbr": "OKC",
    "wins": 15,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "MIN",
@@ -69,7 +69,7 @@
   },
   {
    "abbr": "DET",
-   "wins": 16,
+   "wins": 17,
    "losses": 12
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "abbr": "DAL",
-   "wins": 16,
+   "wins": 17,
    "losses": 11
   },
   {
@@ -115,7 +115,7 @@
   {
    "abbr": "TOR",
    "wins": 12,
-   "losses": 16
+   "losses": 17
   },
   {
    "abbr": "ORL",
@@ -125,7 +125,7 @@
   {
    "abbr": "GSW",
    "wins": 15,
-   "losses": 13
+   "losses": 14
   },
   {
    "abbr": "CHA",
@@ -134,7 +134,7 @@
   },
   {
    "abbr": "WAS",
-   "wins": 10,
+   "wins": 11,
    "losses": 19
   },
   {
