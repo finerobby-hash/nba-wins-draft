@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T16:18:05Z",
+ "updated": "2026-12-26T15:33:24Z",
  "source": "ESPN standings feed",
  "teams": [
   {
    "abbr": "NYK",
    "wins": 15,
-   "losses": 15
+   "losses": 16
   },
   {
    "abbr": "BOS",
-   "wins": 22,
+   "wins": 23,
    "losses": 8
   },
   {
    "abbr": "DEN",
-   "wins": 16,
+   "wins": 17,
    "losses": 12
   },
   {
@@ -59,13 +59,13 @@
   },
   {
    "abbr": "OKC",
-   "wins": 16,
+   "wins": 17,
    "losses": 14
   },
   {
    "abbr": "MIN",
    "wins": 21,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "DET",
@@ -75,7 +75,7 @@
   {
    "abbr": "MIA",
    "wins": 20,
-   "losses": 10
+   "losses": 11
   },
   {
    "abbr": "ATL",
@@ -104,12 +104,12 @@
   },
   {
    "abbr": "SAS",
-   "wins": 26,
+   "wins": 27,
    "losses": 6
   },
   {
    "abbr": "PHI",
-   "wins": 19,
+   "wins": 20,
    "losses": 11
   },
   {
@@ -125,7 +125,7 @@
   {
    "abbr": "GSW",
    "wins": 15,
-   "losses": 15
+   "losses": 16
   },
   {
    "abbr": "CHA",
@@ -150,7 +150,7 @@
   {
    "abbr": "LAL",
    "wins": 23,
-   "losses": 7
+   "losses": 8
   }
  ]
 }
